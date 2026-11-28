@@ -1,0 +1,8 @@
+*.tar.gz
+*.bak
+node-info.txt
+wgcf-account.toml
+wgcf-profile.conf
+config.json
+*.key
+*.crt
